@@ -11,16 +11,7 @@ function App() {
           text="Currently Computer Science and Engineering Student at University of Moratuwa in Sri Lanka.Full-stack web developer.Love to web design & development and 
         curious to learn then Mobile App development also"
         />
-        {/* Should contain one Skill component
-        for each web dev skill that you have,
-        customized with props */}
-        <div className="skill-list">
-          <SkillList skill="HTML+css" emoji="😌" backgroundColor="blue" />
-          <SkillList skill="Javascript" emoji="👌" backgroundColor="red" />
-          <SkillList skill="React" emoji="🐦‍🔥" backgroundColor="green" />
-          <SkillList skill="MongoDB" emoji="⚙️" backgroundColor="yellow" />
-          <SkillList skill="NodeJs" emoji="🫡" backgroundColor="yellow" />
-        </div>
+        <SkillList />
       </div>
     </div>
   );
@@ -42,11 +33,22 @@ function Intro(prop) {
   );
 }
 
-function SkillList(prop) {
+function Skill(prop) {
   return (
     <div className="skill" style={{ backgroundColor: prop.backgroundColor }}>
       <span>{prop.skill}</span>
       <span>{prop.emoji}</span>
+    </div>
+  );
+}
+function SkillList() {
+  return (
+    <div className="skill-list">
+      <Skill skill="HTML+css" emoji="😌" backgroundColor="blue" />
+      <Skill skill="Javascript" emoji="👌" backgroundColor="red" />
+      <Skill skill="React" emoji="🐦‍🔥" backgroundColor="green" />
+      <Skill skill="MongoDB" emoji="⚙️" backgroundColor="yellow" />
+      <Skill skill="NodeJs" emoji="🫡" backgroundColor="yellow" />
     </div>
   );
 }

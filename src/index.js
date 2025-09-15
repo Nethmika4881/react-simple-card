@@ -28,8 +28,8 @@ function App() {
 
 function Avatar() {
   return (
-    <div className="avatar">
-      <img src="me.jpg" alt="my" style={{ width: "100%" }} />
+    <div>
+      <img className="avatar" src="me.jpg" alt="my" />
     </div>
   );
 }
